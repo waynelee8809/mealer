@@ -3,7 +3,7 @@ name : testing testing workflow
 
 on : 
     push: 
-        branches: main
+        branches: hello
 #the jobs you want to automate        
 jobs:
   # your first jobs
@@ -16,5 +16,5 @@ jobs:
              run: echo  "welcome to ci/cd"
 #step 2: run a command 
           - name : goodbye user
-          run : echo "Goodbye user"
+            run : echo "Goodbye user"
                     
